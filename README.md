@@ -8,10 +8,10 @@ The dataset contains **48,000 images** distributed across 24 classes, with 2,000
 
 | Property | Description |
 |---|---|
-| Total images | ≈48,000 |
-| Number of classes | 24 |
+| Total images | ≈51,000 |
+| Number of classes | 26 |
 | Images per class | ≈2,000 |
-| Classes | Uppercase letters (A–Z, excluding 2 letters) |
+| Classes | Uppercase letters (A–Z) |
 | Format | PNG |
 | Naming convention | `LETTER_XXXXX.png` |
 | License | CC BY-SA 4.0 |
